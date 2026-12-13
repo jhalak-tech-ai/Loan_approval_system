@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Credit Card Loan Approval</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>💳 Credit Card Loan Approval</h1>
+      <p>Machine Learning Powered Decision System</p>
+    </header>
+
+    <form id="loanForm">
+      <div class="grid">
+        <div class="field">
+          <label>Age</label>
+          <input type="number" name="age" value="30" min="18" max="100" required />
+        </div>
+        <div class="field">
+          <label>Annual Income ($)</label>
+          <input type="number" name="annual_income" value="60000" min="0" required />
+        </div>
+        <div class="field">
+          <label>Credit Score (300-900)</label>
+          <input type="number" name="credit_score" value="700" min="300" max="900" required />
+        </div>
+        <div class="field">
+          <label>Employment Years</label>
+          <input type="number" name="employment_years" value="5" min="0" max="60" required />
+        </div>
+        <div class="field">
+          <label>Existing Loans</label>
+          <input type="number" name="existing_loans" value="1" min="0" max="20" required />
+        </div>
+        <div class="field">
+          <label>Loan Amount ($)</label>
+          <input type="number" name="loan_amount" value="25000" min="1" required />
+        </div>
+        <div class="field">
+          <label>Loan Term (Months)</label>
+          <select name="loan_term_months">
+            <option value="12">12</option>
+            <option value="24">24</option>
+            <option value="36" selected>36</option>
+            <option value="48">48</option>
+            <option value="60">60</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>DTI Ratio (0-1)</label>
+          <input type="number" name="dti_ratio" value="0.35" step="0.01" min="0" max="1" required />
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Check Eligibility</button>
+    </form>
+
+    <div id="result" class="result hidden"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
